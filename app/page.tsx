@@ -123,7 +123,7 @@ export default function Home() {
             <p>BRADO FOCUS STUDIO was founded by Brado Ke, the creative identity of Bradley Luvai. Working across music, photography, graphic design, digital content and podcasting, Brado brings an artist's perspective to building a home for ideas and creative expression.</p>
             <p>His vision is to create opportunities for emerging voices, connect creative disciplines and build platforms that tell authentic stories from Kenya to the wider world.</p>
             <div className="founder-links"><a href="https://www.instagram.com/official_brado_ke/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.youtube.com/@Brado_ke" target="_blank" rel="noreferrer">YouTube ↗</a></div>
-            <p className="founder-image-note">Portrait shown is a temporary stock image. Replace with an approved founder photograph before public promotion.</p>
+            <p className="founder-image-note">Founder visual identity panel. An approved founder portrait can be added when supplied.</p>
           </div>
         </div>
       </section>
@@ -175,7 +175,7 @@ export default function Home() {
       <footer className="footer">
         <a className="brand-lockup footer-lockup" href="#home"><img className="studio-logo" src="/brado-focus-studio-logo.svg" alt="BRADO FOCUS Studio" /></a>
         <p>CREATE. CONNECT. INSPIRE. IMPACT.</p>
-        <div className="footer-links"><a href="https://www.instagram.com/official_brado_ke/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.youtube.com/@Brado_ke" target="_blank" rel="noreferrer">YouTube ↗</a><a href="mailto:hello@bradofocusstudio.com">Email the studio ↗</a><a href="#home">Back to top ↑</a></div>
+        <div className="footer-links"><a href="https://www.instagram.com/official_brado_ke/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.youtube.com/@Brado_ke" target="_blank" rel="noreferrer">YouTube ↗</a><a href="https://wa.me/?text=Hello%20BRADO%20FOCUS%20STUDIO">WhatsApp ↗</a><a href="#home">Back to top ↑</a></div>
         <small className="copyright">© {new Date().getFullYear()} BRADO FOCUS STUDIO. ALL RIGHTS RESERVED. · NAIROBI, KENYA</small>
       </footer>
     </main>
