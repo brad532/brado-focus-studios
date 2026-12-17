@@ -26,7 +26,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="brand-lockup" href="#home" aria-label="BRADO FOCUS STUDIO home" onClick={closeMenu}>
-          <span className="brand-symbol" aria-hidden="true"><span /></span>
+          <img className="studio-logo" src="/brado-focus-studio-logo.svg" alt="BRADO FOCUS Studio" />
           <span className="brand-type"><strong>BRADO</strong><small>FOCUS</small><em>Studio</em></span>
         </a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen}>
@@ -118,7 +118,7 @@ export default function Home() {
 
       <footer className="footer">
         <a className="brand-lockup footer-lockup" href="#home">
-          <span className="brand-symbol" aria-hidden="true"><span /></span>
+          <img className="studio-logo" src="/brado-focus-studio-logo.svg" alt="BRADO FOCUS Studio" />
           <span className="brand-type"><strong>BRADO</strong><small>FOCUS</small><em>Studio</em></span>
         </a>
         <p>CREATE. CONNECT. INSPIRE. IMPACT.</p>
